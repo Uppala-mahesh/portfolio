@@ -10,7 +10,7 @@ export const identity = {
   email: 'uppalamahesh777@gmail.com',
   github: 'https://github.com/Uppala-mahesh',
   linkedin: 'https://www.linkedin.com/in/mahesh-uppala-957328332',
-  resume: '/Mahesh_Uppala_Resume.pdf',
+  resume: import.meta.env.BASE_URL + 'Mahesh_Uppala_Resume.pdf',
 }
 
 // v3: stack folds into the project cards — four real sections after the hero
@@ -23,8 +23,8 @@ export const nav = [
 
 // ─── Hero lamp (v3) — agent-written values, REVIEW THEM ───────────────
 export const lampHero = {
-  dark: '/nataraja-dark-1600.webp',
-  gold: '/nataraja-gold-1600.webp',
+  dark: import.meta.env.BASE_URL + 'nataraja-dark-1600.webp',
+  gold: import.meta.env.BASE_URL + 'nataraja-gold-1600.webp',
   dsaStart: '2026-10-19', // DAY 001 of the DSA placement plan
   // Statue hotspots. at = [x, y] as fractions of the IMAGE (1600×1195).
   // r = reach, in image-height units. The lamp must rest ~0.5 s.
